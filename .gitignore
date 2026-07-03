@@ -12,10 +12,12 @@
 
 # testing
 /coverage
+/.qa/
 
 # next.js
 /.next/
 /out/
+/.open-next/
 
 # production
 /build
